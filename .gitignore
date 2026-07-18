@@ -1,0 +1,12 @@
+**/node_modules/
+**/node_modules
+**/out/
+**/tmp/
+**/.DS_Store
+**/*.mp4
+**/*.mov
+**/*.webm
+**/*.log
+.env
+.env.*
+!.env.example

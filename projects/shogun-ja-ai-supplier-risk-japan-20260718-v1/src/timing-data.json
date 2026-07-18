@@ -1,0 +1,162 @@
+{
+  "fps": 30,
+  "audio": "audio/shogun-ja-ai-supplier-risk-japan-20260718-v1-narration-ja.mp3",
+  "duration": 96.696,
+  "durationFrames": 2931,
+  "scenes": [
+    {
+      "id": "opening",
+      "start": 0.0,
+      "end": 13.392,
+      "duration": 13.392,
+      "startFrame": 0,
+      "durationFrames": 402
+    },
+    {
+      "id": "workflow",
+      "start": 13.392,
+      "end": 27.695999999999998,
+      "duration": 14.304,
+      "startFrame": 401,
+      "durationFrames": 430
+    },
+    {
+      "id": "agent",
+      "start": 27.695999999999998,
+      "end": 41.879999999999995,
+      "duration": 14.184,
+      "startFrame": 830,
+      "durationFrames": 426
+    },
+    {
+      "id": "problem",
+      "start": 41.879999999999995,
+      "end": 54.88799999999999,
+      "duration": 13.008,
+      "startFrame": 1256,
+      "durationFrames": 391
+    },
+    {
+      "id": "routing",
+      "start": 54.88799999999999,
+      "end": 70.032,
+      "duration": 15.144,
+      "startFrame": 1646,
+      "durationFrames": 455
+    },
+    {
+      "id": "closing",
+      "start": 70.032,
+      "end": 96.696,
+      "duration": 26.664,
+      "startFrame": 2100,
+      "durationFrames": 800
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 7.2540000000000004,
+      "text": "企業のAI供給元は、価格とモデル数だけで選びません。",
+      "startFrame": 0,
+      "endFrame": 218
+    },
+    {
+      "index": 2,
+      "start": 7.2540000000000004,
+      "end": 13.392,
+      "text": "適合性、安定性、監査性の三条件を確認します。",
+      "startFrame": 217,
+      "endFrame": 402
+    },
+    {
+      "index": 3,
+      "start": 13.392,
+      "end": 20.81907692307692,
+      "text": "業務、言語、データ処理、利用規約への適合を確認します。",
+      "startFrame": 401,
+      "endFrame": 625
+    },
+    {
+      "index": 4,
+      "start": 20.81907692307692,
+      "end": 27.695999999999998,
+      "text": "高性能でも、企業条件に合わなければ採用できません。",
+      "startFrame": 624,
+      "endFrame": 831
+    },
+    {
+      "index": 5,
+      "start": 27.695999999999998,
+      "end": 34.788,
+      "text": "障害、速度低下、利用制限の変更へ備えます。",
+      "startFrame": 830,
+      "endFrame": 1044
+    },
+    {
+      "index": 6,
+      "start": 34.788,
+      "end": 41.879999999999995,
+      "text": "代替モデルへ切り替えられる設計が必要です。",
+      "startFrame": 1043,
+      "endFrame": 1257
+    },
+    {
+      "index": 7,
+      "start": 41.879999999999995,
+      "end": 47.93023255813953,
+      "text": "利用者、時刻、モデル、用途を記録します。",
+      "startFrame": 1256,
+      "endFrame": 1438
+    },
+    {
+      "index": 8,
+      "start": 47.93023255813953,
+      "end": 54.88799999999999,
+      "text": "問題発生後に、利用経路と責任範囲を追跡します。",
+      "startFrame": 1437,
+      "endFrame": 1647
+    },
+    {
+      "index": 9,
+      "start": 54.88799999999999,
+      "end": 61.16721951219512,
+      "text": "供給元の条件は継続的に変化します。",
+      "startFrame": 1646,
+      "endFrame": 1836
+    },
+    {
+      "index": 10,
+      "start": 61.16721951219512,
+      "end": 70.032,
+      "text": "接続、稼働、権限、ログを同じ管理層で確認します。",
+      "startFrame": 1835,
+      "endFrame": 2101
+    },
+    {
+      "index": 11,
+      "start": 70.032,
+      "end": 79.17394285714286,
+      "text": "企業が確認すべきなのは、価格だけではありません。",
+      "startFrame": 2100,
+      "endFrame": 2376
+    },
+    {
+      "index": 12,
+      "start": 79.17394285714286,
+      "end": 87.55405714285715,
+      "text": "適合性、安定性、監査性を継続して評価します。",
+      "startFrame": 2375,
+      "endFrame": 2627
+    },
+    {
+      "index": 13,
+      "start": 87.55405714285715,
+      "end": 96.696,
+      "text": "Shogunは、AI供給元を管理しやすくします。",
+      "startFrame": 2626,
+      "endFrame": 2901
+    }
+  ]
+}

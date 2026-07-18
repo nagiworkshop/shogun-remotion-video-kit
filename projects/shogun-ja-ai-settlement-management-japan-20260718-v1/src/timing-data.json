@@ -1,0 +1,162 @@
+{
+  "fps": 30,
+  "audio": "audio/shogun-ja-ai-settlement-management-japan-20260718-v1-narration-ja.mp3",
+  "duration": 89.88,
+  "durationFrames": 2727,
+  "scenes": [
+    {
+      "id": "opening",
+      "start": 0.0,
+      "end": 14.832,
+      "duration": 14.832,
+      "startFrame": 0,
+      "durationFrames": 445
+    },
+    {
+      "id": "workflow",
+      "start": 14.832,
+      "end": 27.96,
+      "duration": 13.128,
+      "startFrame": 444,
+      "durationFrames": 394
+    },
+    {
+      "id": "agent",
+      "start": 27.96,
+      "end": 39.384,
+      "duration": 11.424,
+      "startFrame": 838,
+      "durationFrames": 343
+    },
+    {
+      "id": "problem",
+      "start": 39.384,
+      "end": 52.248000000000005,
+      "duration": 12.864,
+      "startFrame": 1181,
+      "durationFrames": 386
+    },
+    {
+      "id": "routing",
+      "start": 52.248000000000005,
+      "end": 65.06400000000001,
+      "duration": 12.816,
+      "startFrame": 1567,
+      "durationFrames": 385
+    },
+    {
+      "id": "closing",
+      "start": 65.06400000000001,
+      "end": 89.88000000000001,
+      "duration": 24.816,
+      "startFrame": 1951,
+      "durationFrames": 745
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 6.942638297872341,
+      "text": "AI APIへの接続は、短時間で完了できます。",
+      "startFrame": 0,
+      "endFrame": 209
+    },
+    {
+      "index": 2,
+      "start": 6.942638297872341,
+      "end": 14.832,
+      "text": "企業の契約と精算には、多くの確認作業が発生します。",
+      "startFrame": 208,
+      "endFrame": 445
+    },
+    {
+      "index": 3,
+      "start": 14.832,
+      "end": 21.396,
+      "text": "供給元ごとに契約と支払い条件が異なります。",
+      "startFrame": 444,
+      "endFrame": 642
+    },
+    {
+      "index": 4,
+      "start": 21.396,
+      "end": 27.96,
+      "text": "残高と利用実績の照合作業も増えていきます。",
+      "startFrame": 641,
+      "endFrame": 839
+    },
+    {
+      "index": 5,
+      "start": 27.96,
+      "end": 33.672000000000004,
+      "text": "総額だけでは、部門ごとの費用を確認できません。",
+      "startFrame": 838,
+      "endFrame": 1011
+    },
+    {
+      "index": 6,
+      "start": 33.672000000000004,
+      "end": 39.384,
+      "text": "利用明細と組織情報を結び付ける必要があります。",
+      "startFrame": 1010,
+      "endFrame": 1182
+    },
+    {
+      "index": 7,
+      "start": 39.384,
+      "end": 46.734857142857145,
+      "text": "Token単価だけでは、企業の総コストを比較できません。",
+      "startFrame": 1181,
+      "endFrame": 1403
+    },
+    {
+      "index": 8,
+      "start": 46.734857142857145,
+      "end": 52.248000000000005,
+      "text": "経理と運用の管理作業もコストに含まれます。",
+      "startFrame": 1402,
+      "endFrame": 1568
+    },
+    {
+      "index": 9,
+      "start": 52.248000000000005,
+      "end": 59.213217391304354,
+      "text": "利用記録を組織、プロジェクト、用途へひも付けます。",
+      "startFrame": 1567,
+      "endFrame": 1777
+    },
+    {
+      "index": 10,
+      "start": 59.213217391304354,
+      "end": 65.06400000000001,
+      "text": "財務、調達、技術が同じ明細を確認できます。",
+      "startFrame": 1776,
+      "endFrame": 1952
+    },
+    {
+      "index": 11,
+      "start": 65.06400000000001,
+      "end": 73.65415384615386,
+      "text": "AI導入の負担は、Token単価だけでは決まりません。",
+      "startFrame": 1951,
+      "endFrame": 2210
+    },
+    {
+      "index": 12,
+      "start": 73.65415384615386,
+      "end": 81.60800000000002,
+      "text": "支払い、請求、社内精算まで設計する必要があります。",
+      "startFrame": 2209,
+      "endFrame": 2449
+    },
+    {
+      "index": 13,
+      "start": 81.60800000000002,
+      "end": 89.88000000000001,
+      "text": "Shogunは、利用と精算をつなぐ基盤を目指します。",
+      "startFrame": 2448,
+      "endFrame": 2697
+    }
+  ]
+}

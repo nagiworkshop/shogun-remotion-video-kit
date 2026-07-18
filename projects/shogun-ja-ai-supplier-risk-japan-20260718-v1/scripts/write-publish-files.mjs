@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import path from 'node:path';
+const root=process.cwd(); const videoId=path.basename(root); const data=JSON.parse(fs.readFileSync(path.join(root,'src','content-data.json'),'utf8')); const m=data.metadata;
+const out=path.join(root,'out','youtube-publish',videoId); fs.mkdirSync(out,{recursive:true});
+fs.writeFileSync(path.join(out,`${videoId}-youtube-title-ja.txt`),`${m.youtubeTitle}\n`,'utf8');
+fs.writeFileSync(path.join(out,`${videoId}-youtube-description-ja.txt`),`${m.youtubeDescription}\n\n${m.hashtags.join(' ')}\n`,'utf8');
+fs.writeFileSync(path.join(out,`${videoId}-youtube-hashtags-ja.txt`),`${m.hashtags.map((tag)=>`${tag},`).join(' ')}\n`,'utf8');
+fs.writeFileSync(path.join(out,`${videoId}-x-post-ja.txt`),`${m.xPostBody}\n\n${m.hashtags.join(' ')}\n`,'utf8');
+fs.writeFileSync(path.join(out,`${videoId}-youtube-playlist-ja.txt`),`${m.youtubePlaylist}\n`,'utf8');
+fs.writeFileSync(path.join(out,`${videoId}-narration-script-ja.txt`),`${[m.youtubeTitle,...data.scenes.map((scene)=>scene.narration)].join('\n\n')}\n`,'utf8');
+fs.writeFileSync(path.join(out,`${videoId}-youtube-upload-checklist.md`),`# YouTube アップロードチェックリスト\n\n- [ ] ${videoId}.mp4\n- [ ] ${videoId}-subtitle-ja.srt\n- [ ] ${videoId}-youtube-title-ja.txt\n- [ ] ${videoId}-youtube-description-ja.txt\n- [ ] ${videoId}-youtube-hashtags-ja.txt\n- [ ] ${videoId}-youtube-thumbnail-ja.png\n- [ ] ${videoId}-youtube-playlist-ja.txt\n- [ ] ${videoId}-x-post-ja.txt\n- [ ] ${videoId}-narration-script-ja.txt\n\n## 設定\n\n- 公開設定：最初は限定公開\n- 動画の言語：日本語\n- 視聴者：子ども向けではない\n- カテゴリ：科学と技術\n- 再生リスト：${m.youtubePlaylist}\n- 字幕：タイミングありの SRT を使用\n`,'utf8');

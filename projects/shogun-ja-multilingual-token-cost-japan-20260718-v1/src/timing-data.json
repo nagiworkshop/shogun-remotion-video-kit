@@ -1,0 +1,162 @@
+{
+  "fps": 30,
+  "audio": "audio/shogun-ja-multilingual-token-cost-japan-20260718-v1-narration-ja.mp3",
+  "duration": 95.616,
+  "durationFrames": 2899,
+  "scenes": [
+    {
+      "id": "opening",
+      "start": 0.0,
+      "end": 13.296,
+      "duration": 13.296,
+      "startFrame": 0,
+      "durationFrames": 399
+    },
+    {
+      "id": "workflow",
+      "start": 13.296,
+      "end": 28.752,
+      "duration": 15.456,
+      "startFrame": 398,
+      "durationFrames": 464
+    },
+    {
+      "id": "agent",
+      "start": 28.752,
+      "end": 42.504,
+      "duration": 13.752,
+      "startFrame": 862,
+      "durationFrames": 413
+    },
+    {
+      "id": "problem",
+      "start": 42.504,
+      "end": 56.784,
+      "duration": 14.28,
+      "startFrame": 1275,
+      "durationFrames": 429
+    },
+    {
+      "id": "routing",
+      "start": 56.784,
+      "end": 69.312,
+      "duration": 12.528,
+      "startFrame": 1703,
+      "durationFrames": 376
+    },
+    {
+      "id": "closing",
+      "start": 69.312,
+      "end": 95.616,
+      "duration": 26.304,
+      "startFrame": 2079,
+      "durationFrames": 790
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 6.064842105263157,
+      "text": "多言語AIのコストは、文字数だけでは判断できません。",
+      "startFrame": 0,
+      "endFrame": 182
+    },
+    {
+      "index": 2,
+      "start": 6.064842105263157,
+      "end": 13.296,
+      "text": "言語、モデル、タスク、出力の長さでToken消費が変わります。",
+      "startFrame": 181,
+      "endFrame": 399
+    },
+    {
+      "index": 3,
+      "start": 13.296,
+      "end": 21.668,
+      "text": "翻訳、要約、検索、顧客対応では処理構造が異なります。",
+      "startFrame": 398,
+      "endFrame": 651
+    },
+    {
+      "index": 4,
+      "start": 21.668,
+      "end": 28.752,
+      "text": "一つの平均単価では、改善点を判断できません。",
+      "startFrame": 650,
+      "endFrame": 863
+    },
+    {
+      "index": 5,
+      "start": 28.752,
+      "end": 36.7473488372093,
+      "text": "低単価でも、再試行が増えれば総コストは上がります。",
+      "startFrame": 862,
+      "endFrame": 1103
+    },
+    {
+      "index": 6,
+      "start": 36.7473488372093,
+      "end": 42.504,
+      "text": "タスク完了までのコストで比較します。",
+      "startFrame": 1102,
+      "endFrame": 1276
+    },
+    {
+      "index": 7,
+      "start": 42.504,
+      "end": 50.833999999999996,
+      "text": "部門ごとにサービスが分かれると、利用量を比較できません。",
+      "startFrame": 1275,
+      "endFrame": 1526
+    },
+    {
+      "index": 8,
+      "start": 50.833999999999996,
+      "end": 56.784,
+      "text": "総額だけでは、改善対象を特定できません。",
+      "startFrame": 1525,
+      "endFrame": 1704
+    },
+    {
+      "index": 9,
+      "start": 56.784,
+      "end": 62.648170212765955,
+      "text": "言語、用途、品質、予算でモデルを選択します。",
+      "startFrame": 1703,
+      "endFrame": 1880
+    },
+    {
+      "index": 10,
+      "start": 62.648170212765955,
+      "end": 69.312,
+      "text": "Token量、成功率、再試行を継続して記録します。",
+      "startFrame": 1879,
+      "endFrame": 2080
+    },
+    {
+      "index": 11,
+      "start": 69.312,
+      "end": 77.84302702702702,
+      "text": "見るべきなのは、文字数や単価だけではありません。",
+      "startFrame": 2079,
+      "endFrame": 2336
+    },
+    {
+      "index": 12,
+      "start": 77.84302702702702,
+      "end": 86.01859459459459,
+      "text": "タスク完了までのToken、品質、再試行です。",
+      "startFrame": 2335,
+      "endFrame": 2581
+    },
+    {
+      "index": 13,
+      "start": 86.01859459459459,
+      "end": 95.616,
+      "text": "Shogunは、多言語AIコストを管理しやすくします。",
+      "startFrame": 2580,
+      "endFrame": 2869
+    }
+  ]
+}

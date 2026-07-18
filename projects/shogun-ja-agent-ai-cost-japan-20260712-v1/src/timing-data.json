@@ -1,0 +1,242 @@
+{
+  "fps": 30,
+  "audio": "audio/shogun-ja-agent-ai-cost-japan-20260712-v1-narration-ja.mp3",
+  "duration": 92.184,
+  "durationFrames": 2796,
+  "scenes": [
+    {
+      "id": "opening",
+      "start": 0.0,
+      "end": 13.392,
+      "duration": 13.392,
+      "startFrame": 0,
+      "durationFrames": 402
+    },
+    {
+      "id": "difference",
+      "start": 13.392,
+      "end": 29.112000000000002,
+      "duration": 15.72,
+      "startFrame": 401,
+      "durationFrames": 472
+    },
+    {
+      "id": "growth",
+      "start": 29.112000000000002,
+      "end": 43.32,
+      "duration": 14.208,
+      "startFrame": 873,
+      "durationFrames": 427
+    },
+    {
+      "id": "problem",
+      "start": 43.32,
+      "end": 61.2,
+      "duration": 17.88,
+      "startFrame": 1299,
+      "durationFrames": 537
+    },
+    {
+      "id": "metrics",
+      "start": 61.2,
+      "end": 77.664,
+      "duration": 16.464,
+      "startFrame": 1836,
+      "durationFrames": 494
+    },
+    {
+      "id": "closing",
+      "start": 77.664,
+      "end": 92.184,
+      "duration": 14.52,
+      "startFrame": 2329,
+      "durationFrames": 436
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 2.9016,
+      "text": "企業は生成 AI のコストを、",
+      "startFrame": 0,
+      "endFrame": 88
+    },
+    {
+      "index": 2,
+      "start": 2.9016,
+      "end": 6.026400000000001,
+      "text": "モデル単価で比較しがちです。",
+      "startFrame": 87,
+      "endFrame": 181
+    },
+    {
+      "index": 3,
+      "start": 6.026400000000001,
+      "end": 9.5976,
+      "text": "しかし Agent が働き始めると、",
+      "startFrame": 180,
+      "endFrame": 288
+    },
+    {
+      "index": 4,
+      "start": 9.5976,
+      "end": 13.392,
+      "text": "単価だけでは費用を説明できません。",
+      "startFrame": 287,
+      "endFrame": 402
+    },
+    {
+      "index": 5,
+      "start": 13.392,
+      "end": 17.59876056338028,
+      "text": "通常のチャットは、一往復で終わります。",
+      "startFrame": 401,
+      "endFrame": 528
+    },
+    {
+      "index": 6,
+      "start": 17.59876056338028,
+      "end": 22.026929577464788,
+      "text": "Agent はタスクを分解し、資料を探し、",
+      "startFrame": 527,
+      "endFrame": 661
+    },
+    {
+      "index": 7,
+      "start": 22.026929577464788,
+      "end": 25.569464788732393,
+      "text": "ツールを使い、結果を確認します。",
+      "startFrame": 660,
+      "endFrame": 768
+    },
+    {
+      "index": 8,
+      "start": 25.569464788732393,
+      "end": 29.112000000000002,
+      "text": "失敗すれば、もう一度実行します。",
+      "startFrame": 767,
+      "endFrame": 874
+    },
+    {
+      "index": 9,
+      "start": 29.112000000000002,
+      "end": 32.05158620689655,
+      "text": "モデル価格が下がっても、",
+      "startFrame": 873,
+      "endFrame": 962
+    },
+    {
+      "index": 10,
+      "start": 32.05158620689655,
+      "end": 36.46096551724138,
+      "text": "企業の総支出が下がるとは限りません。",
+      "startFrame": 961,
+      "endFrame": 1094
+    },
+    {
+      "index": 11,
+      "start": 36.46096551724138,
+      "end": 39.64551724137931,
+      "text": "業務と実行回数が増えれば、",
+      "startFrame": 1093,
+      "endFrame": 1190
+    },
+    {
+      "index": 12,
+      "start": 39.64551724137931,
+      "end": 43.32,
+      "text": "全体の利用量は大きくなります。",
+      "startFrame": 1189,
+      "endFrame": 1300
+    },
+    {
+      "index": 13,
+      "start": 43.32,
+      "end": 48.92096385542169,
+      "text": "見るべきなのは、Token の総量だけではありません。",
+      "startFrame": 1299,
+      "endFrame": 1468
+    },
+    {
+      "index": 14,
+      "start": 48.92096385542169,
+      "end": 53.22939759036145,
+      "text": "どの部門、どの Agent、どのタスクか。",
+      "startFrame": 1467,
+      "endFrame": 1597
+    },
+    {
+      "index": 15,
+      "start": 53.22939759036145,
+      "end": 57.32240963855422,
+      "text": "どのモデルを使い、何回再試行したのか。",
+      "startFrame": 1596,
+      "endFrame": 1720
+    },
+    {
+      "index": 16,
+      "start": 57.32240963855422,
+      "end": 61.2,
+      "text": "記録がなければ原因を判断できません。",
+      "startFrame": 1719,
+      "endFrame": 1836
+    },
+    {
+      "index": 17,
+      "start": 61.2,
+      "end": 66.43854545454546,
+      "text": "有効な指標は、タスク一件の AI コストです。",
+      "startFrame": 1836,
+      "endFrame": 1994
+    },
+    {
+      "index": 18,
+      "start": 66.43854545454546,
+      "end": 70.67927272727273,
+      "text": "成功率、処理時間、削減できた人手。",
+      "startFrame": 1993,
+      "endFrame": 2121
+    },
+    {
+      "index": 19,
+      "start": 70.67927272727273,
+      "end": 73.67272727272727,
+      "text": "用量が増えたかではなく、",
+      "startFrame": 2120,
+      "endFrame": 2211
+    },
+    {
+      "index": 20,
+      "start": 73.67272727272727,
+      "end": 77.664,
+      "text": "成果につながったかを評価します。",
+      "startFrame": 2210,
+      "endFrame": 2330
+    },
+    {
+      "index": 21,
+      "start": 77.664,
+      "end": 84.03242105263158,
+      "text": "Agent コストは、継続的な運用コストになります。",
+      "startFrame": 2329,
+      "endFrame": 2521
+    },
+    {
+      "index": 22,
+      "start": 84.03242105263158,
+      "end": 88.36294736842105,
+      "text": "タスク単位で用量と成果を確認する。",
+      "startFrame": 2520,
+      "endFrame": 2651
+    },
+    {
+      "index": 23,
+      "start": 88.36294736842105,
+      "end": 92.184,
+      "text": "それが、本番導入の出発点です。",
+      "startFrame": 2650,
+      "endFrame": 2766
+    }
+  ]
+}

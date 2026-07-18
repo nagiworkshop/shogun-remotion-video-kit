@@ -1,0 +1,162 @@
+{
+  "fps": 30,
+  "audio": "audio/shogun-ja-multi-model-selection-japan-20260718-v1-narration-ja.mp3",
+  "duration": 84.192,
+  "durationFrames": 2556,
+  "scenes": [
+    {
+      "id": "opening",
+      "start": 0.0,
+      "end": 10.56,
+      "duration": 10.56,
+      "startFrame": 0,
+      "durationFrames": 317
+    },
+    {
+      "id": "workflow",
+      "start": 10.56,
+      "end": 24.096,
+      "duration": 13.536,
+      "startFrame": 316,
+      "durationFrames": 407
+    },
+    {
+      "id": "agent",
+      "start": 24.096,
+      "end": 36.936,
+      "duration": 12.84,
+      "startFrame": 722,
+      "durationFrames": 386
+    },
+    {
+      "id": "problem",
+      "start": 36.936,
+      "end": 48.816,
+      "duration": 11.88,
+      "startFrame": 1108,
+      "durationFrames": 357
+    },
+    {
+      "id": "routing",
+      "start": 48.816,
+      "end": 59.184000000000005,
+      "duration": 10.368,
+      "startFrame": 1464,
+      "durationFrames": 312
+    },
+    {
+      "id": "closing",
+      "start": 59.184000000000005,
+      "end": 84.19200000000001,
+      "duration": 25.008,
+      "startFrame": 1775,
+      "durationFrames": 751
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 5.893953488372093,
+      "text": "永遠に最も優れたモデルを決める必要はありません。",
+      "startFrame": 0,
+      "endFrame": 177
+    },
+    {
+      "index": 2,
+      "start": 5.893953488372093,
+      "end": 10.56,
+      "text": "目の前の業務に適したモデルを選びます。",
+      "startFrame": 176,
+      "endFrame": 317
+    },
+    {
+      "index": 3,
+      "start": 10.56,
+      "end": 16.739478260869564,
+      "text": "モデルの価格、性能、提供条件は変化します。",
+      "startFrame": 316,
+      "endFrame": 503
+    },
+    {
+      "index": 4,
+      "start": 16.739478260869564,
+      "end": 24.096,
+      "text": "選択を固定すると、切り替えの負担が大きくなります。",
+      "startFrame": 502,
+      "endFrame": 723
+    },
+    {
+      "index": 5,
+      "start": 24.096,
+      "end": 29.932363636363636,
+      "text": "業務ごとに必要な品質と速度は異なります。",
+      "startFrame": 722,
+      "endFrame": 898
+    },
+    {
+      "index": 6,
+      "start": 29.932363636363636,
+      "end": 36.936,
+      "text": "すべての処理へ同じモデルを使う必要はありません。",
+      "startFrame": 897,
+      "endFrame": 1109
+    },
+    {
+      "index": 7,
+      "start": 36.936,
+      "end": 43.39252173913044,
+      "text": "一社固有の仕様へ依存すると、移行が難しくなります。",
+      "startFrame": 1108,
+      "endFrame": 1302
+    },
+    {
+      "index": 8,
+      "start": 43.39252173913044,
+      "end": 48.816,
+      "text": "価格変更や障害に備えた代替経路が必要です。",
+      "startFrame": 1301,
+      "endFrame": 1465
+    },
+    {
+      "index": 9,
+      "start": 48.816,
+      "end": 54.22539130434783,
+      "text": "タスクと企業ルールに応じて、モデルを選択します。",
+      "startFrame": 1464,
+      "endFrame": 1627
+    },
+    {
+      "index": 10,
+      "start": 54.22539130434783,
+      "end": 59.184000000000005,
+      "text": "結果、応答時間、コストを継続的に記録します。",
+      "startFrame": 1626,
+      "endFrame": 1776
+    },
+    {
+      "index": 11,
+      "start": 59.184000000000005,
+      "end": 67.91695238095238,
+      "text": "企業が買うのは、モデル名だけではありません。",
+      "startFrame": 1775,
+      "endFrame": 2038
+    },
+    {
+      "index": 12,
+      "start": 67.91695238095238,
+      "end": 73.07733333333333,
+      "text": "業務に必要な処理能力です。",
+      "startFrame": 2037,
+      "endFrame": 2193
+    },
+    {
+      "index": 13,
+      "start": 73.07733333333333,
+      "end": 84.19200000000001,
+      "text": "Shogunは、モデル選択を調整できる基盤を目指します。",
+      "startFrame": 2192,
+      "endFrame": 2526
+    }
+  ]
+}

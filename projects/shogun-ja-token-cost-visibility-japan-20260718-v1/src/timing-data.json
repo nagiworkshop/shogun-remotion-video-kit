@@ -1,0 +1,162 @@
+{
+  "fps": 30,
+  "audio": "audio/shogun-ja-token-cost-visibility-japan-20260718-v1-narration-ja.mp3",
+  "duration": 93.408,
+  "durationFrames": 2833,
+  "scenes": [
+    {
+      "id": "opening",
+      "start": 0.0,
+      "end": 12.768,
+      "duration": 12.768,
+      "startFrame": 0,
+      "durationFrames": 384
+    },
+    {
+      "id": "workflow",
+      "start": 12.768,
+      "end": 28.944,
+      "duration": 16.176,
+      "startFrame": 383,
+      "durationFrames": 486
+    },
+    {
+      "id": "agent",
+      "start": 28.944,
+      "end": 41.736,
+      "duration": 12.792,
+      "startFrame": 868,
+      "durationFrames": 384
+    },
+    {
+      "id": "problem",
+      "start": 41.736,
+      "end": 55.08,
+      "duration": 13.344,
+      "startFrame": 1252,
+      "durationFrames": 401
+    },
+    {
+      "id": "routing",
+      "start": 55.08,
+      "end": 68.4,
+      "duration": 13.32,
+      "startFrame": 1652,
+      "durationFrames": 400
+    },
+    {
+      "id": "closing",
+      "start": 68.4,
+      "end": 93.408,
+      "duration": 25.008,
+      "startFrame": 2052,
+      "durationFrames": 751
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 5.958400000000001,
+      "text": "モデル単価が下がれば、AIコストも下がる。",
+      "startFrame": 0,
+      "endFrame": 179
+    },
+    {
+      "index": 2,
+      "start": 5.958400000000001,
+      "end": 12.768,
+      "text": "しかし、実際の請求額は単価だけでは決まりません。",
+      "startFrame": 178,
+      "endFrame": 384
+    },
+    {
+      "index": 3,
+      "start": 12.768,
+      "end": 21.50304,
+      "text": "AIが日常業務へ入るほど、利用者と実行回数が増えます。",
+      "startFrame": 383,
+      "endFrame": 646
+    },
+    {
+      "index": 4,
+      "start": 21.50304,
+      "end": 28.944,
+      "text": "Agentは継続的なモデル呼び出しを生みます。",
+      "startFrame": 645,
+      "endFrame": 869
+    },
+    {
+      "index": 5,
+      "start": 28.944,
+      "end": 35.476085106382975,
+      "text": "総額だけでは、コスト増加の原因を判断できません。",
+      "startFrame": 868,
+      "endFrame": 1065
+    },
+    {
+      "index": 6,
+      "start": 35.476085106382975,
+      "end": 41.736,
+      "text": "部門、業務、モデルごとの利用構造を記録します。",
+      "startFrame": 1064,
+      "endFrame": 1253
+    },
+    {
+      "index": 7,
+      "start": 41.736,
+      "end": 48.852799999999995,
+      "text": "設定ミスと再試行は、短期間で利用量を増やします。",
+      "startFrame": 1252,
+      "endFrame": 1466
+    },
+    {
+      "index": 8,
+      "start": 48.852799999999995,
+      "end": 55.08,
+      "text": "予算上限と警告で、増加を早期に確認します。",
+      "startFrame": 1465,
+      "endFrame": 1653
+    },
+    {
+      "index": 9,
+      "start": 55.08,
+      "end": 62.51441860465117,
+      "text": "Tokenを減らすことだけが目的ではありません。",
+      "startFrame": 1652,
+      "endFrame": 1876
+    },
+    {
+      "index": 10,
+      "start": 62.51441860465117,
+      "end": 68.4,
+      "text": "タスク単位でコストと成果を確認します。",
+      "startFrame": 1875,
+      "endFrame": 2052
+    },
+    {
+      "index": 11,
+      "start": 68.4,
+      "end": 76.35709090909091,
+      "text": "Tokenは、技術指標だけではありません。",
+      "startFrame": 2052,
+      "endFrame": 2291
+    },
+    {
+      "index": 12,
+      "start": 76.35709090909091,
+      "end": 83.93527272727273,
+      "text": "継続して観測すべき企業の運用コストです。",
+      "startFrame": 2290,
+      "endFrame": 2519
+    },
+    {
+      "index": 13,
+      "start": 83.93527272727273,
+      "end": 93.408,
+      "text": "Shogunは、利用量と予算を管理しやすくします。",
+      "startFrame": 2518,
+      "endFrame": 2803
+    }
+  ]
+}

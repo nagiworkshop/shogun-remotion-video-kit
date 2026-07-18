@@ -1,0 +1,162 @@
+{
+  "fps": 30,
+  "audio": "audio/shogun-ja-cross-border-multi-model-japan-20260718-v1-narration-ja.mp3",
+  "duration": 92.688,
+  "durationFrames": 2811,
+  "scenes": [
+    {
+      "id": "opening",
+      "start": 0.0,
+      "end": 14.64,
+      "duration": 14.64,
+      "startFrame": 0,
+      "durationFrames": 440
+    },
+    {
+      "id": "workflow",
+      "start": 14.64,
+      "end": 28.944000000000003,
+      "duration": 14.304,
+      "startFrame": 439,
+      "durationFrames": 430
+    },
+    {
+      "id": "agent",
+      "start": 28.944000000000003,
+      "end": 42.648,
+      "duration": 13.704,
+      "startFrame": 868,
+      "durationFrames": 412
+    },
+    {
+      "id": "problem",
+      "start": 42.648,
+      "end": 56.088,
+      "duration": 13.44,
+      "startFrame": 1279,
+      "durationFrames": 404
+    },
+    {
+      "id": "routing",
+      "start": 56.088,
+      "end": 67.584,
+      "duration": 11.496,
+      "startFrame": 1682,
+      "durationFrames": 345
+    },
+    {
+      "id": "closing",
+      "start": 67.584,
+      "end": 92.688,
+      "duration": 25.104,
+      "startFrame": 2027,
+      "durationFrames": 754
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 7.905600000000001,
+      "text": "海外拠点ごとに生成AIを導入すると、選択肢は増えます。",
+      "startFrame": 0,
+      "endFrame": 238
+    },
+    {
+      "index": 2,
+      "start": 7.905600000000001,
+      "end": 14.64,
+      "text": "同時に、契約、API、権限、請求が分散します。",
+      "startFrame": 237,
+      "endFrame": 440
+    },
+    {
+      "index": 3,
+      "start": 14.64,
+      "end": 22.552851063829788,
+      "text": "供給元へ直接依存すると、変更のたびに改修が必要です。",
+      "startFrame": 439,
+      "endFrame": 677
+    },
+    {
+      "index": 4,
+      "start": 22.552851063829788,
+      "end": 28.944000000000003,
+      "text": "共通の接続層が、業務側への影響を抑えます。",
+      "startFrame": 676,
+      "endFrame": 869
+    },
+    {
+      "index": 5,
+      "start": 28.944000000000003,
+      "end": 35.93583673469388,
+      "text": "データと利用目的は、地域や部門によって異なります。",
+      "startFrame": 868,
+      "endFrame": 1079
+    },
+    {
+      "index": 6,
+      "start": 35.93583673469388,
+      "end": 42.648,
+      "text": "利用者、拠点、用途に応じて利用範囲を設定します。",
+      "startFrame": 1078,
+      "endFrame": 1280
+    },
+    {
+      "index": 7,
+      "start": 42.648,
+      "end": 50.174400000000006,
+      "text": "通貨と請求主体が異なると、全社支出が見えにくくなります。",
+      "startFrame": 1279,
+      "endFrame": 1506
+    },
+    {
+      "index": 8,
+      "start": 50.174400000000006,
+      "end": 56.088,
+      "text": "拠点、業務、モデルごとの利用記録が必要です。",
+      "startFrame": 1505,
+      "endFrame": 1683
+    },
+    {
+      "index": 9,
+      "start": 56.088,
+      "end": 62.77172093023256,
+      "text": "地域、用途、コスト、社内方針でモデルを選択します。",
+      "startFrame": 1682,
+      "endFrame": 1884
+    },
+    {
+      "index": 10,
+      "start": 62.77172093023256,
+      "end": 67.584,
+      "text": "結果と利用量を共通の記録へ残します。",
+      "startFrame": 1883,
+      "endFrame": 2028
+    },
+    {
+      "index": 11,
+      "start": 67.584,
+      "end": 76.3704,
+      "text": "重要なのは、海外拠点の選択肢を減らすことではありません。",
+      "startFrame": 2027,
+      "endFrame": 2292
+    },
+    {
+      "index": 12,
+      "start": 76.3704,
+      "end": 83.274,
+      "text": "接続、権限、請求、記録を共通化することです。",
+      "startFrame": 2291,
+      "endFrame": 2499
+    },
+    {
+      "index": 13,
+      "start": 83.274,
+      "end": 92.688,
+      "text": "Shogunは、海外AI利用を管理しやすい基盤を目指します。",
+      "startFrame": 2498,
+      "endFrame": 2781
+    }
+  ]
+}

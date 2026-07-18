@@ -1,0 +1,162 @@
+{
+  "fps": 30,
+  "audio": "audio/shogun-ja-low-cost-model-cross-border-japan-20260718-v1-narration-ja.mp3",
+  "duration": 94.104,
+  "durationFrames": 2854,
+  "scenes": [
+    {
+      "id": "opening",
+      "start": 0.0,
+      "end": 11.88,
+      "duration": 11.88,
+      "startFrame": 0,
+      "durationFrames": 357
+    },
+    {
+      "id": "workflow",
+      "start": 11.88,
+      "end": 25.128,
+      "duration": 13.248,
+      "startFrame": 356,
+      "durationFrames": 398
+    },
+    {
+      "id": "agent",
+      "start": 25.128,
+      "end": 38.256,
+      "duration": 13.128,
+      "startFrame": 753,
+      "durationFrames": 394
+    },
+    {
+      "id": "problem",
+      "start": 38.256,
+      "end": 53.328,
+      "duration": 15.072,
+      "startFrame": 1147,
+      "durationFrames": 453
+    },
+    {
+      "id": "routing",
+      "start": 53.328,
+      "end": 66.624,
+      "duration": 13.296,
+      "startFrame": 1599,
+      "durationFrames": 399
+    },
+    {
+      "id": "closing",
+      "start": 66.624,
+      "end": 94.104,
+      "duration": 27.48,
+      "startFrame": 1998,
+      "durationFrames": 825
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 5.576326530612245,
+      "text": "低コストAIは、企業にとって重要な選択肢です。",
+      "startFrame": 0,
+      "endFrame": 168
+    },
+    {
+      "index": 2,
+      "start": 5.576326530612245,
+      "end": 11.88,
+      "text": "ただし、本番採用はAPI単価だけでは決められません。",
+      "startFrame": 167,
+      "endFrame": 357
+    },
+    {
+      "index": 3,
+      "start": 11.88,
+      "end": 18.63918367346939,
+      "text": "公開評価だけでは、自社業務の結果を判断できません。",
+      "startFrame": 356,
+      "endFrame": 560
+    },
+    {
+      "index": 4,
+      "start": 18.63918367346939,
+      "end": 25.128,
+      "text": "実際の文書、言語、形式で品質と速度を確認します。",
+      "startFrame": 559,
+      "endFrame": 754
+    },
+    {
+      "index": 5,
+      "start": 25.128,
+      "end": 33.11895652173913,
+      "text": "低単価でも、失敗と再試行が増えれば総コストは上がります。",
+      "startFrame": 753,
+      "endFrame": 994
+    },
+    {
+      "index": 6,
+      "start": 33.11895652173913,
+      "end": 38.256,
+      "text": "成功率と運用工数を含めて比較します。",
+      "startFrame": 993,
+      "endFrame": 1148
+    },
+    {
+      "index": 7,
+      "start": 38.256,
+      "end": 45.49056,
+      "text": "データ処理、利用規約、サポート体制を確認します。",
+      "startFrame": 1147,
+      "endFrame": 1365
+    },
+    {
+      "index": 8,
+      "start": 45.49056,
+      "end": 53.328,
+      "text": "技術的に使えることと、企業で採用できることは別です。",
+      "startFrame": 1364,
+      "endFrame": 1600
+    },
+    {
+      "index": 9,
+      "start": 53.328,
+      "end": 59.276210526315786,
+      "text": "価格、品質、提供条件は変化します。",
+      "startFrame": 1599,
+      "endFrame": 1779
+    },
+    {
+      "index": 10,
+      "start": 59.276210526315786,
+      "end": 66.624,
+      "text": "代替モデルへ切り替えられる状態を保ちます。",
+      "startFrame": 1778,
+      "endFrame": 1999
+    },
+    {
+      "index": 11,
+      "start": 66.624,
+      "end": 74.98747826086957,
+      "text": "低コストモデルは、価格だけで評価しません。",
+      "startFrame": 1998,
+      "endFrame": 2250
+    },
+    {
+      "index": 12,
+      "start": 74.98747826086957,
+      "end": 84.54573913043478,
+      "text": "品質、条件、データ、切り替え可能性を確認します。",
+      "startFrame": 2249,
+      "endFrame": 2537
+    },
+    {
+      "index": 13,
+      "start": 84.54573913043478,
+      "end": 94.104,
+      "text": "Shogunは、モデル選択を調整しやすくします。",
+      "startFrame": 2536,
+      "endFrame": 2824
+    }
+  ]
+}

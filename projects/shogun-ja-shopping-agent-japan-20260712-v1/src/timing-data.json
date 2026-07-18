@@ -1,0 +1,250 @@
+{
+  "fps": 30,
+  "audio": "audio/shogun-ja-shopping-agent-japan-20260712-v1-narration-ja.mp3",
+  "duration": 94.728,
+  "durationFrames": 2872,
+  "scenes": [
+    {
+      "id": "opening",
+      "start": 0.0,
+      "end": 13.992,
+      "duration": 13.992,
+      "startFrame": 0,
+      "durationFrames": 420
+    },
+    {
+      "id": "shift",
+      "start": 13.992,
+      "end": 28.92,
+      "duration": 14.928,
+      "startFrame": 419,
+      "durationFrames": 448
+    },
+    {
+      "id": "data",
+      "start": 28.92,
+      "end": 44.352000000000004,
+      "duration": 15.432,
+      "startFrame": 867,
+      "durationFrames": 463
+    },
+    {
+      "id": "problem",
+      "start": 44.352000000000004,
+      "end": 59.040000000000006,
+      "duration": 14.688,
+      "startFrame": 1330,
+      "durationFrames": 441
+    },
+    {
+      "id": "cost",
+      "start": 59.040000000000006,
+      "end": 79.272,
+      "duration": 20.232,
+      "startFrame": 1771,
+      "durationFrames": 607
+    },
+    {
+      "id": "closing",
+      "start": 79.272,
+      "end": 94.72800000000001,
+      "duration": 15.456,
+      "startFrame": 2378,
+      "durationFrames": 464
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 3.3036666666666665,
+      "text": "これまでのネットショッピングでは、",
+      "startFrame": 0,
+      "endFrame": 100
+    },
+    {
+      "index": 2,
+      "start": 3.3036666666666665,
+      "end": 7.773333333333333,
+      "text": "利用者が自分で検索し、商品を比較していました。",
+      "startFrame": 99,
+      "endFrame": 234
+    },
+    {
+      "index": 3,
+      "start": 7.773333333333333,
+      "end": 9.911,
+      "text": "これからは、その多くを",
+      "startFrame": 233,
+      "endFrame": 298
+    },
+    {
+      "index": 4,
+      "start": 9.911,
+      "end": 13.992,
+      "text": "AI Agent が代行する可能性があります。",
+      "startFrame": 297,
+      "endFrame": 420
+    },
+    {
+      "index": 5,
+      "start": 13.992,
+      "end": 18.893731343283584,
+      "text": "利用者は、予算や用途、好みを伝えるだけです。",
+      "startFrame": 419,
+      "endFrame": 567
+    },
+    {
+      "index": 6,
+      "start": 18.893731343283584,
+      "end": 22.013014925373135,
+      "text": "Agent は商品情報を読み、",
+      "startFrame": 566,
+      "endFrame": 661
+    },
+    {
+      "index": 7,
+      "start": 22.013014925373135,
+      "end": 25.355104477611942,
+      "text": "条件に合わない候補を外します。",
+      "startFrame": 660,
+      "endFrame": 761
+    },
+    {
+      "index": 8,
+      "start": 25.355104477611942,
+      "end": 28.92,
+      "text": "そして少数の選択肢を提示します。",
+      "startFrame": 760,
+      "endFrame": 868
+    },
+    {
+      "index": 9,
+      "start": 28.92,
+      "end": 33.81904761904762,
+      "text": "重要になるのは、企業側の商品データです。",
+      "startFrame": 867,
+      "endFrame": 1015
+    },
+    {
+      "index": 10,
+      "start": 33.81904761904762,
+      "end": 37.248380952380955,
+      "text": "仕様、在庫、価格、返品条件。",
+      "startFrame": 1014,
+      "endFrame": 1118
+    },
+    {
+      "index": 11,
+      "start": 37.248380952380955,
+      "end": 39.45295238095238,
+      "text": "情報が不完全なら、",
+      "startFrame": 1117,
+      "endFrame": 1184
+    },
+    {
+      "index": 12,
+      "start": 39.45295238095238,
+      "end": 44.352000000000004,
+      "text": "自動選択の候補から外れるかもしれません。",
+      "startFrame": 1183,
+      "endFrame": 1331
+    },
+    {
+      "index": 13,
+      "start": 44.352000000000004,
+      "end": 49.89009836065574,
+      "text": "確認すべきなのは、チャット画面ではありません。",
+      "startFrame": 1330,
+      "endFrame": 1497
+    },
+    {
+      "index": 14,
+      "start": 49.89009836065574,
+      "end": 53.74268852459017,
+      "text": "商品データは構造化されているか。",
+      "startFrame": 1496,
+      "endFrame": 1613
+    },
+    {
+      "index": 15,
+      "start": 53.74268852459017,
+      "end": 56.15055737704919,
+      "text": "価格と在庫は最新か。",
+      "startFrame": 1612,
+      "endFrame": 1685
+    },
+    {
+      "index": 16,
+      "start": 56.15055737704919,
+      "end": 59.040000000000006,
+      "text": "推薦理由を説明できるか。",
+      "startFrame": 1684,
+      "endFrame": 1772
+    },
+    {
+      "index": 17,
+      "start": 59.040000000000006,
+      "end": 62.955870967741944,
+      "text": "一つの買い物の裏側では、",
+      "startFrame": 1771,
+      "endFrame": 1889
+    },
+    {
+      "index": 18,
+      "start": 62.955870967741944,
+      "end": 68.50335483870968,
+      "text": "複数のモデル呼び出しが発生します。",
+      "startFrame": 1888,
+      "endFrame": 2056
+    },
+    {
+      "index": 19,
+      "start": 68.50335483870968,
+      "end": 73.3981935483871,
+      "text": "応答速度、成功率、実行コスト。",
+      "startFrame": 2055,
+      "endFrame": 2202
+    },
+    {
+      "index": 20,
+      "start": 73.3981935483871,
+      "end": 79.272,
+      "text": "企業は一緒に設計する必要があります。",
+      "startFrame": 2201,
+      "endFrame": 2379
+    },
+    {
+      "index": 21,
+      "start": 79.272,
+      "end": 84.91135135135136,
+      "text": "ショッピング Agent は、単なる新機能ではありません。",
+      "startFrame": 2378,
+      "endFrame": 2548
+    },
+    {
+      "index": 22,
+      "start": 84.91135135135136,
+      "end": 87.83545945945947,
+      "text": "商品、データ、業務ルールを、",
+      "startFrame": 2547,
+      "endFrame": 2636
+    },
+    {
+      "index": 23,
+      "start": 87.83545945945947,
+      "end": 90.96843243243245,
+      "text": "AI が安全かつ正確に扱えるか。",
+      "startFrame": 2635,
+      "endFrame": 2730
+    },
+    {
+      "index": 24,
+      "start": 90.96843243243245,
+      "end": 94.72800000000001,
+      "text": "そこから新しい購買体験が始まります。",
+      "startFrame": 2729,
+      "endFrame": 2842
+    }
+  ]
+}

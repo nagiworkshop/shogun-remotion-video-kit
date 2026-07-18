@@ -1,0 +1,162 @@
+{
+  "fps": 30,
+  "audio": "audio/shogun-ja-enterprise-ai-gateway-japan-20260718-v1-narration-ja.mp3",
+  "duration": 90.312,
+  "durationFrames": 2740,
+  "scenes": [
+    {
+      "id": "opening",
+      "start": 0.0,
+      "end": 12.168,
+      "duration": 12.168,
+      "startFrame": 0,
+      "durationFrames": 366
+    },
+    {
+      "id": "workflow",
+      "start": 12.168,
+      "end": 26.856,
+      "duration": 14.688,
+      "startFrame": 365,
+      "durationFrames": 441
+    },
+    {
+      "id": "agent",
+      "start": 26.856,
+      "end": 41.376000000000005,
+      "duration": 14.52,
+      "startFrame": 805,
+      "durationFrames": 436
+    },
+    {
+      "id": "problem",
+      "start": 41.376000000000005,
+      "end": 55.36800000000001,
+      "duration": 13.992,
+      "startFrame": 1241,
+      "durationFrames": 420
+    },
+    {
+      "id": "routing",
+      "start": 55.36800000000001,
+      "end": 67.272,
+      "duration": 11.904,
+      "startFrame": 1661,
+      "durationFrames": 358
+    },
+    {
+      "id": "closing",
+      "start": 67.272,
+      "end": 90.31200000000001,
+      "duration": 23.04,
+      "startFrame": 2018,
+      "durationFrames": 692
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 6.318,
+      "text": "生成AIモデルが増えるほど、企業の選択肢は広がります。",
+      "startFrame": 0,
+      "endFrame": 190
+    },
+    {
+      "index": 2,
+      "start": 6.318,
+      "end": 12.168,
+      "text": "しかし本番業務では、運用の複雑さも増えていきます。",
+      "startFrame": 189,
+      "endFrame": 366
+    },
+    {
+      "index": 3,
+      "start": 12.168,
+      "end": 20.0016,
+      "text": "モデルごとの個別対応は、保守作業を分散させます。",
+      "startFrame": 365,
+      "endFrame": 601
+    },
+    {
+      "index": 4,
+      "start": 20.0016,
+      "end": 26.856,
+      "text": "共通の接続層が、変更の影響を小さくします。",
+      "startFrame": 600,
+      "endFrame": 806
+    },
+    {
+      "index": 5,
+      "start": 26.856,
+      "end": 34.252981132075476,
+      "text": "統一APIだけでは、企業運用として十分ではありません。",
+      "startFrame": 805,
+      "endFrame": 1028
+    },
+    {
+      "index": 6,
+      "start": 34.252981132075476,
+      "end": 41.376000000000005,
+      "text": "部門、利用者、モデル、目的を記録する必要があります。",
+      "startFrame": 1027,
+      "endFrame": 1242
+    },
+    {
+      "index": 7,
+      "start": 41.376000000000005,
+      "end": 49.56643902439025,
+      "text": "契約とアカウントが増えるほど、請求は分散します。",
+      "startFrame": 1241,
+      "endFrame": 1487
+    },
+    {
+      "index": 8,
+      "start": 49.56643902439025,
+      "end": 55.36800000000001,
+      "text": "問題発生時の追跡も難しくなります。",
+      "startFrame": 1486,
+      "endFrame": 1662
+    },
+    {
+      "index": 9,
+      "start": 55.36800000000001,
+      "end": 62.17028571428572,
+      "text": "タスクと企業ルールに応じて、モデルを選択します。",
+      "startFrame": 1661,
+      "endFrame": 1866
+    },
+    {
+      "index": 10,
+      "start": 62.17028571428572,
+      "end": 67.272,
+      "text": "結果と利用量を同じ場所へ記録します。",
+      "startFrame": 1865,
+      "endFrame": 2019
+    },
+    {
+      "index": 11,
+      "start": 67.272,
+      "end": 73.97984810126583,
+      "text": "重要なのは、モデルを増やすことではありません。",
+      "startFrame": 2018,
+      "endFrame": 2220
+    },
+    {
+      "index": 12,
+      "start": 73.97984810126583,
+      "end": 82.14592405063291,
+      "text": "コスト、権限、利用記録を一つのルールで管理することです。",
+      "startFrame": 2219,
+      "endFrame": 2465
+    },
+    {
+      "index": 13,
+      "start": 82.14592405063291,
+      "end": 90.31200000000001,
+      "text": "Shogunは、企業向けAI Gatewayを目指します。",
+      "startFrame": 2464,
+      "endFrame": 2710
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "fps": 30,
+  "audio": "audio/shogun-ja-token-demand-enterprise-japan-20260712-v1-narration-ja.mp3",
+  "duration": 95.88,
+  "durationFrames": 2907,
+  "scenes": [
+    {
+      "id": "opening",
+      "start": 0.0,
+      "end": 16.344,
+      "duration": 16.344,
+      "startFrame": 0,
+      "durationFrames": 491
+    },
+    {
+      "id": "shift",
+      "start": 16.344,
+      "end": 32.784000000000006,
+      "duration": 16.44,
+      "startFrame": 490,
+      "durationFrames": 494
+    },
+    {
+      "id": "agent",
+      "start": 32.784000000000006,
+      "end": 48.40800000000001,
+      "duration": 15.624,
+      "startFrame": 983,
+      "durationFrames": 469
+    },
+    {
+      "id": "problem",
+      "start": 48.40800000000001,
+      "end": 64.39200000000001,
+      "duration": 15.984,
+      "startFrame": 1452,
+      "durationFrames": 480
+    },
+    {
+      "id": "measure",
+      "start": 64.39200000000001,
+      "end": 81.36000000000001,
+      "duration": 16.968,
+      "startFrame": 1931,
+      "durationFrames": 510
+    },
+    {
+      "id": "closing",
+      "start": 81.36000000000001,
+      "end": 95.88000000000001,
+      "duration": 14.52,
+      "startFrame": 2440,
+      "durationFrames": 436
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 5.373369863013699,
+      "text": "生成 AI には、大きな期待と慎重な見方があります。",
+      "startFrame": 0,
+      "endFrame": 162
+    },
+    {
+      "index": 2,
+      "start": 5.373369863013699,
+      "end": 9.627287671232878,
+      "text": "Token 需要が続くかを判断するには、",
+      "startFrame": 161,
+      "endFrame": 289
+    },
+    {
+      "index": 3,
+      "start": 9.627287671232878,
+      "end": 11.86619178082192,
+      "text": "短期の話題ではなく、",
+      "startFrame": 288,
+      "endFrame": 356
+    },
+    {
+      "index": 4,
+      "start": 11.86619178082192,
+      "end": 16.344,
+      "text": "AI が企業の仕事に入っているかを見ます。",
+      "startFrame": 355,
+      "endFrame": 491
+    },
+    {
+      "index": 5,
+      "start": 16.344,
+      "end": 20.865000000000002,
+      "text": "モデル学習は、集中して行うプロジェクトです。",
+      "startFrame": 490,
+      "endFrame": 626
+    },
+    {
+      "index": 6,
+      "start": 20.865000000000002,
+      "end": 25.180500000000002,
+      "text": "企業の日常利用では、推論が繰り返されます。",
+      "startFrame": 625,
+      "endFrame": 756
+    },
+    {
+      "index": 7,
+      "start": 25.180500000000002,
+      "end": 28.468500000000002,
+      "text": "顧客対応、文書、開発、社内検索。",
+      "startFrame": 755,
+      "endFrame": 855
+    },
+    {
+      "index": 8,
+      "start": 28.468500000000002,
+      "end": 32.784000000000006,
+      "text": "仕事が動くたびに、新しい処理が発生します。",
+      "startFrame": 854,
+      "endFrame": 984
+    },
+    {
+      "index": 9,
+      "start": 32.784000000000006,
+      "end": 38.364000000000004,
+      "text": "Agent は、一つの依頼を複数の処理に分解します。",
+      "startFrame": 983,
+      "endFrame": 1151
+    },
+    {
+      "index": 10,
+      "start": 38.364000000000004,
+      "end": 43.05120000000001,
+      "text": "資料を探し、候補を比較し、結果を確認する。",
+      "startFrame": 1150,
+      "endFrame": 1292
+    },
+    {
+      "index": 11,
+      "start": 43.05120000000001,
+      "end": 44.83680000000001,
+      "text": "指示は一回でも、",
+      "startFrame": 1291,
+      "endFrame": 1346
+    },
+    {
+      "index": 12,
+      "start": 44.83680000000001,
+      "end": 48.40800000000001,
+      "text": "裏側では何度もモデルが動きます。",
+      "startFrame": 1345,
+      "endFrame": 1453
+    },
+    {
+      "index": 13,
+      "start": 48.40800000000001,
+      "end": 53.978181818181824,
+      "text": "利用量が増えたこと自体は、成功ではありません。",
+      "startFrame": 1452,
+      "endFrame": 1620
+    },
+    {
+      "index": 14,
+      "start": 53.978181818181824,
+      "end": 57.853090909090916,
+      "text": "業務が拡大して価値を生んだのか。",
+      "startFrame": 1619,
+      "endFrame": 1736
+    },
+    {
+      "index": 15,
+      "start": 57.853090909090916,
+      "end": 61.24363636363637,
+      "text": "無駄な呼び出しが増えたのか。",
+      "startFrame": 1735,
+      "endFrame": 1838
+    },
+    {
+      "index": 16,
+      "start": 61.24363636363637,
+      "end": 64.39200000000001,
+      "text": "結果と合わせて判断します。",
+      "startFrame": 1837,
+      "endFrame": 1932
+    },
+    {
+      "index": 17,
+      "start": 64.39200000000001,
+      "end": 69.34100000000001,
+      "text": "必要なのは、社会全体の予測ではありません。",
+      "startFrame": 1931,
+      "endFrame": 2081
+    },
+    {
+      "index": 18,
+      "start": 69.34100000000001,
+      "end": 73.11166666666668,
+      "text": "自社のどの業務で AI を使うのか。",
+      "startFrame": 2080,
+      "endFrame": 2194
+    },
+    {
+      "index": 19,
+      "start": 73.11166666666668,
+      "end": 77.35366666666668,
+      "text": "頻度、成功率、処理時間、単位コスト。",
+      "startFrame": 2193,
+      "endFrame": 2321
+    },
+    {
+      "index": 20,
+      "start": 77.35366666666668,
+      "end": 81.36000000000001,
+      "text": "自社のデータで継続性を判断します。",
+      "startFrame": 2320,
+      "endFrame": 2441
+    },
+    {
+      "index": 21,
+      "start": 81.36000000000001,
+      "end": 85.79666666666668,
+      "text": "Token 需要を決めるのは、実際の仕事です。",
+      "startFrame": 2440,
+      "endFrame": 2574
+    },
+    {
+      "index": 22,
+      "start": 85.79666666666668,
+      "end": 89.22500000000001,
+      "text": "AI が安定して業務を完了できるか。",
+      "startFrame": 2573,
+      "endFrame": 2677
+    },
+    {
+      "index": 23,
+      "start": 89.22500000000001,
+      "end": 92.04833333333335,
+      "text": "業務成果と運用コストを測る。",
+      "startFrame": 2676,
+      "endFrame": 2762
+    },
+    {
+      "index": 24,
+      "start": 92.04833333333335,
+      "end": 95.88000000000001,
+      "text": "そこから企業 AI の実需が見えてきます。",
+      "startFrame": 2761,
+      "endFrame": 2877
+    }
+  ]
+}

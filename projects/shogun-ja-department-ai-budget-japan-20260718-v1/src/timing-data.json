@@ -1,0 +1,162 @@
+{
+  "fps": 30,
+  "audio": "audio/shogun-ja-department-ai-budget-japan-20260718-v1-narration-ja.mp3",
+  "duration": 91.368,
+  "durationFrames": 2772,
+  "scenes": [
+    {
+      "id": "opening",
+      "start": 0.0,
+      "end": 12.696,
+      "duration": 12.696,
+      "startFrame": 0,
+      "durationFrames": 381
+    },
+    {
+      "id": "workflow",
+      "start": 12.696,
+      "end": 25.32,
+      "duration": 12.624,
+      "startFrame": 380,
+      "durationFrames": 379
+    },
+    {
+      "id": "agent",
+      "start": 25.32,
+      "end": 39.0,
+      "duration": 13.68,
+      "startFrame": 759,
+      "durationFrames": 411
+    },
+    {
+      "id": "problem",
+      "start": 39.0,
+      "end": 51.84,
+      "duration": 12.84,
+      "startFrame": 1170,
+      "durationFrames": 386
+    },
+    {
+      "id": "routing",
+      "start": 51.84,
+      "end": 64.896,
+      "duration": 13.056,
+      "startFrame": 1555,
+      "durationFrames": 392
+    },
+    {
+      "id": "closing",
+      "start": 64.896,
+      "end": 91.368,
+      "duration": 26.472,
+      "startFrame": 1946,
+      "durationFrames": 795
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 6.73665306122449,
+      "text": "本番業務では、モデル単価だけを見ても管理できません。",
+      "startFrame": 0,
+      "endFrame": 203
+    },
+    {
+      "index": 2,
+      "start": 6.73665306122449,
+      "end": 12.696,
+      "text": "部門、業務、利用量を結び付ける必要があります。",
+      "startFrame": 202,
+      "endFrame": 381
+    },
+    {
+      "index": 3,
+      "start": 12.696,
+      "end": 18.888905660377358,
+      "text": "共通アカウントだけでは、費用を部門へ配賦できません。",
+      "startFrame": 380,
+      "endFrame": 567
+    },
+    {
+      "index": 4,
+      "start": 18.888905660377358,
+      "end": 25.32,
+      "text": "利用者、プロジェクト、タスクを呼び出し時に記録します。",
+      "startFrame": 566,
+      "endFrame": 760
+    },
+    {
+      "index": 5,
+      "start": 25.32,
+      "end": 33.3495652173913,
+      "text": "Agentは、一つの業務で複数回モデルを呼び出します。",
+      "startFrame": 759,
+      "endFrame": 1001
+    },
+    {
+      "index": 6,
+      "start": 33.3495652173913,
+      "end": 39.0,
+      "text": "タスク完了までの総コストを確認します。",
+      "startFrame": 1000,
+      "endFrame": 1170
+    },
+    {
+      "index": 7,
+      "start": 39.0,
+      "end": 45.889756097560976,
+      "text": "予算超過を月末に知るのでは、対応が遅れます。",
+      "startFrame": 1170,
+      "endFrame": 1377
+    },
+    {
+      "index": 8,
+      "start": 45.889756097560976,
+      "end": 51.84,
+      "text": "部門別上限と段階的な警告を設定します。",
+      "startFrame": 1376,
+      "endFrame": 1556
+    },
+    {
+      "index": 9,
+      "start": 51.84,
+      "end": 58.78468085106383,
+      "text": "コスト削減だけでは、品質と生産性を判断できません。",
+      "startFrame": 1555,
+      "endFrame": 1764
+    },
+    {
+      "index": 10,
+      "start": 58.78468085106383,
+      "end": 64.896,
+      "text": "処理時間、成功率、成果とコストを比較します。",
+      "startFrame": 1763,
+      "endFrame": 1947
+    },
+    {
+      "index": 11,
+      "start": 64.896,
+      "end": 74.86597402597403,
+      "text": "AIコスト管理は、安いモデルを選ぶことだけではありません。",
+      "startFrame": 1946,
+      "endFrame": 2246
+    },
+    {
+      "index": 12,
+      "start": 74.86597402597403,
+      "end": 82.7731948051948,
+      "text": "利用を部門予算と業務成果へ結び付けることです。",
+      "startFrame": 2245,
+      "endFrame": 2484
+    },
+    {
+      "index": 13,
+      "start": 82.7731948051948,
+      "end": 91.368,
+      "text": "Shogunは、企業AI予算を管理しやすくします。",
+      "startFrame": 2483,
+      "endFrame": 2742
+    }
+  ]
+}

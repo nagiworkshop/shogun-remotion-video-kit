@@ -1,0 +1,162 @@
+{
+  "fps": 30,
+  "audio": "audio/shogun-ja-ai-governance-japan-20260718-v1-narration-ja.mp3",
+  "duration": 87.24,
+  "durationFrames": 2648,
+  "scenes": [
+    {
+      "id": "opening",
+      "start": 0.0,
+      "end": 12.336,
+      "duration": 12.336,
+      "startFrame": 0,
+      "durationFrames": 371
+    },
+    {
+      "id": "workflow",
+      "start": 12.336,
+      "end": 24.192,
+      "duration": 11.856,
+      "startFrame": 370,
+      "durationFrames": 356
+    },
+    {
+      "id": "agent",
+      "start": 24.192,
+      "end": 38.664,
+      "duration": 14.472,
+      "startFrame": 725,
+      "durationFrames": 435
+    },
+    {
+      "id": "problem",
+      "start": 38.664,
+      "end": 51.432,
+      "duration": 12.768,
+      "startFrame": 1159,
+      "durationFrames": 384
+    },
+    {
+      "id": "routing",
+      "start": 51.432,
+      "end": 62.544000000000004,
+      "duration": 11.112,
+      "startFrame": 1542,
+      "durationFrames": 334
+    },
+    {
+      "id": "closing",
+      "start": 62.544000000000004,
+      "end": 87.24000000000001,
+      "duration": 24.696,
+      "startFrame": 1876,
+      "durationFrames": 741
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 6.425000000000001,
+      "text": "企業AIで最も危険なのは、誤答だけではありません。",
+      "startFrame": 0,
+      "endFrame": 193
+    },
+    {
+      "index": 2,
+      "start": 6.425000000000001,
+      "end": 12.336,
+      "text": "問題発生後に、利用状況を追跡できないことです。",
+      "startFrame": 192,
+      "endFrame": 371
+    },
+    {
+      "index": 3,
+      "start": 12.336,
+      "end": 18.779478260869567,
+      "text": "個別アカウントと部署別契約は、管理を分散させます。",
+      "startFrame": 370,
+      "endFrame": 564
+    },
+    {
+      "index": 4,
+      "start": 18.779478260869567,
+      "end": 24.192,
+      "text": "データの流れと権限を全社で確認できません。",
+      "startFrame": 563,
+      "endFrame": 726
+    },
+    {
+      "index": 5,
+      "start": 24.192,
+      "end": 31.575673469387755,
+      "text": "利用者、部門、用途、モデル、実行時刻を記録します。",
+      "startFrame": 725,
+      "endFrame": 948
+    },
+    {
+      "index": 6,
+      "start": 31.575673469387755,
+      "end": 38.664,
+      "text": "異常利用とルール違反を確認できる状態を作ります。",
+      "startFrame": 947,
+      "endFrame": 1160
+    },
+    {
+      "index": 7,
+      "start": 38.664,
+      "end": 45.45548936170213,
+      "text": "業務によって、必要なモデルと許可範囲は異なります。",
+      "startFrame": 1159,
+      "endFrame": 1364
+    },
+    {
+      "index": 8,
+      "start": 45.45548936170213,
+      "end": 51.432,
+      "text": "全員に同じ権限を与える運用は避けるべきです。",
+      "startFrame": 1363,
+      "endFrame": 1543
+    },
+    {
+      "index": 9,
+      "start": 51.432,
+      "end": 57.47113043478261,
+      "text": "認証、アクセス制限、ログを共通ルールで管理します。",
+      "startFrame": 1542,
+      "endFrame": 1725
+    },
+    {
+      "index": 10,
+      "start": 57.47113043478261,
+      "end": 62.544000000000004,
+      "text": "問題が起きたときに利用経路を追跡できます。",
+      "startFrame": 1724,
+      "endFrame": 1877
+    },
+    {
+      "index": 11,
+      "start": 62.544000000000004,
+      "end": 70.3056,
+      "text": "重要なのは、利用を止めることではありません。",
+      "startFrame": 1876,
+      "endFrame": 2110
+    },
+    {
+      "index": 12,
+      "start": 70.3056,
+      "end": 78.0672,
+      "text": "安全に継続できるルールと記録を作ることです。",
+      "startFrame": 2109,
+      "endFrame": 2343
+    },
+    {
+      "index": 13,
+      "start": 78.0672,
+      "end": 87.24000000000001,
+      "text": "Shogunは、監査可能な企業AI基盤を目指します。",
+      "startFrame": 2342,
+      "endFrame": 2618
+    }
+  ]
+}
